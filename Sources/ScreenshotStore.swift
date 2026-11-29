@@ -215,7 +215,7 @@ final class ScreenshotStore {
             }
             UserDefaults.standard.set(true, forKey: Key.loginItemSet)
         } catch {
-            fail("Open at login failed. Keep SC Pro in Applications, then try again.")
+            fail("Open at login failed. Keep Screenshot Pro in Applications, then try again.")
         }
         refreshLoginState()
     }
