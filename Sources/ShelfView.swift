@@ -63,7 +63,7 @@ struct ShelfView: View {
     private var header: some View {
         VStack(alignment: .leading, spacing: 8) {
             VStack(alignment: .leading, spacing: 2) {
-                Text("SC Pro")
+                Text("Screenshot Pro")
                     .font(.headline)
                 Text(store.statusLine)
                     .font(.caption)
@@ -200,7 +200,7 @@ struct ShelfView: View {
             .buttonStyle(.borderless)
             .font(.caption)
             .foregroundStyle(.secondary)
-            Text("Created by DLProjects")
+            Text("Created by Deepend Projects")
                 .font(.caption2)
                 .foregroundStyle(.secondary)
                 .frame(maxWidth: .infinity, alignment: .center)

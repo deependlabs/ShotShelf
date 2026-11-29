@@ -5,7 +5,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
-	<string>SC Pro</string>
+	<string>Screenshot Pro</string>
 	<key>CFBundleExecutable</key>
 	<string>ShotShelf</string>
 	<key>CFBundleIconFile</key>
@@ -15,11 +15,11 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>SC Pro</string>
+	<string>Screenshot Pro</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>NSHumanReadableCopyright</key>
-	<string>Created by DLProjects</string>
+	<string>Created by Deepend Projects</string>
 	<key>CFBundleShortVersionString</key>
 	<string>1.0</string>
 	<key>CFBundleVersion</key>
@@ -33,10 +33,10 @@
 	<key>NSHighResolutionCapable</key>
 	<true/>
 	<key>NSDesktopFolderUsageDescription</key>
-	<string>SC Pro reads your screenshot folder so you can drag recent shots into other apps.</string>
+	<string>Screenshot Pro reads your screenshot folder so you can drag recent shots into other apps.</string>
 	<key>NSDocumentsFolderUsageDescription</key>
-	<string>SC Pro reads screenshots if you save them in Documents.</string>
+	<string>Screenshot Pro reads screenshots if you save them in Documents.</string>
 	<key>NSDownloadsFolderUsageDescription</key>
-	<string>SC Pro reads screenshots if you save them in Downloads.</string>
+	<string>Screenshot Pro reads screenshots if you save them in Downloads.</string>
 </dict>
 </plist>

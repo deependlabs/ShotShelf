@@ -66,7 +66,7 @@ final class StatusBarController: NSObject, NSApplicationDelegate {
         guard let button = statusItem.button else { return }
         button.image = menuImage(ScreenshotStore.menuSymbol)
         button.imagePosition = .imageOnly
-        button.toolTip = "SC Pro"
+        button.toolTip = "Screenshot Pro"
         button.target = self
         button.action = #selector(statusItemClicked)
         button.sendAction(on: [.leftMouseUp, .rightMouseUp])
@@ -354,12 +354,12 @@ final class StatusBarController: NSObject, NSApplicationDelegate {
     private func showMenu() {
         guard let button = statusItem.button else { return }
         let menu = NSMenu()
-        menu.addItem(item("Open SC Pro", action: #selector(openPopoverFromMenu)))
+        menu.addItem(item("Open Screenshot Pro", action: #selector(openPopoverFromMenu)))
         menu.addItem(item("Open Screenshot Folder", action: #selector(openFolderFromMenu)))
         menu.addItem(.separator())
-        menu.addItem(item("Quit SC Pro", action: #selector(quit)))
+        menu.addItem(item("Quit Screenshot Pro", action: #selector(quit)))
         menu.addItem(.separator())
-        let credit = NSMenuItem(title: "Created by DLProjects", action: nil, keyEquivalent: "")
+        let credit = NSMenuItem(title: "Created by Deepend Projects", action: nil, keyEquivalent: "")
         credit.isEnabled = false
         menu.addItem(credit)
         menu.popUp(positioning: nil, at: NSPoint(x: 0, y: button.bounds.minY - 4), in: button)
@@ -381,7 +381,7 @@ final class StatusBarController: NSObject, NSApplicationDelegate {
 
     private func menuImage(_ symbol: String) -> NSImage? {
         let config = NSImage.SymbolConfiguration(pointSize: 15, weight: .medium)
-        guard let base = NSImage(systemSymbolName: symbol, accessibilityDescription: "SC Pro"),
+        guard let base = NSImage(systemSymbolName: symbol, accessibilityDescription: "Screenshot Pro"),
               let image = base.withSymbolConfiguration(config) else { return nil }
         image.isTemplate = true
         return image
